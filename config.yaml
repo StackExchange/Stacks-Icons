@@ -514,9 +514,9 @@ definitions:
         Service=Webhooks, Size=Default: oNbFh6OpcX6YF+2KXRMnwCO5iQDuuLoNEvu28r/i5WA=
         Service=X, Size=Default: QBGGuN5kXw+OyiTXe+zBZLLEIJzOvioqoYqhChRNR4w=
         Service=YouTube, Size=Default: 6C/7gaxTE8HJ3GGODq5XUK1rfHwl/w5iJbZsSn5lJtI=
-        Service=Zoom, Size=32: /9O13h9kSj1COYO9EeWKIkNqL/fwzx5l6GjeG4l7LZs=
-        Service=Zoom, Size=64: QGtsnVblE+kvSbRmS73VDoYevx8rO09K4//grGNM5IQ=
-        Service=Zoom, Size=Default: tYhXbVLJyw5qDCk92hDDsS1+HFh5K58g+ow83ltpeXo=
+        Service=Zoom, Size=32: FhFyvSvHNTa/VA3gnQlLzvTkYmJYBmVZVa8B6DJcEv0=
+        Service=Zoom, Size=64: bWwBjUsdREvx+szqaaFgMOC52qRfDBf7tx8Sho4xRwU=
+        Service=Zoom, Size=Default: ii0hThdKCy6xJN5wgbH4Xh1R7/m2SQ2Rj3CpoyOUPgU=
     Icon/Settings:
         Size=Default, Style=Default: XQMTaYKu95Xzs0jPk7jEG6M1FFz2mHeAi++hkwH/b1w=
         Size=Default, Style=Fill: UOtu6ywLAI8yse/O9lyL+ak1tzOooKl80b3JlhoTZdA=
