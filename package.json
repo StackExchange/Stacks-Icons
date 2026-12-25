@@ -69,7 +69,7 @@
         "mini-svg-data-uri": "^1.4.4",
         "pptxgenjs": "^4.0.1",
         "prettier": "^3.6.2",
-        "rollup": "^4.52.5",
+        "rollup": "^5.2.0",
         "svg-path-parser": "^1.1.0",
         "svgo": "^4.0.0",
         "svgson": "^5.3.1",
